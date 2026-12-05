@@ -16,8 +16,16 @@
 ### `> about`
 
 ```bash
-$ whoami
-Sourabh Kumar — B.E. Computer Science, class of 2027 (CGPA 7.85) · Bengaluru, India
+$ cat about.txt
+Final-year Computer Science student in Bengaluru (class of 2027, CGPA 7.85).
+
+I like projects that leave the screen and work in the real world:
+a Raspberry Pi in a car that warns a drowsy driver and spots potholes,
+and an app that pays fishermen for bringing ocean waste back to shore.
+
+What I enjoy most is the whole path: collecting the data, training the model,
+checking honestly whether it works, writing the backend, and getting it
+running on real hardware.
 
 $ cat interests.txt
 Computer Vision · Backend development · Embedded systems
@@ -41,14 +49,16 @@ LLMs   RAG   DSA
   <img src="https://skillicons.dev/icons?i=python,cpp,c,flask,fastapi,django,opencv,mysql,sqlite,git,github,arduino,raspberrypi&theme=dark&perline=13" />
 </p>
 
-### `> now`
+### `> journey`
 
-- Measuring drowsiness detection accuracy for DriverGuard on labelled video
-- Learning LLMs: prompting, embeddings and RAG
-- Practising DSA on LeetCode
+```bash
+$ git log --oneline --reverse
+a3f9e21  (Apr 2026)  OceanCred: team project, worked on the FastAPI backend
+c71b0d4  (Jun 2026)  DriverGuard Phase I: laptop prototype with live dashboard
+9b4c1f7  (Nov 2026)  DriverGuard Phase II: YOLO11 pothole model on a Raspberry Pi 5, no GPU
+f02e6d3  (Dec 2026)  OceanCred: added Celery + Redis background jobs and tests
+```
 
 ---
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sourabh-kr823&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub streak"/>
-</p>
+<p align="center"><sub><code>$ exit</code> — thanks for stopping by 👋</sub></p>
