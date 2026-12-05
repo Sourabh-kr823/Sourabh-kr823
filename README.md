@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="terminal.svg?v=2" alt="Sourabh Kumar — B.E. Computer Science 2027, Bengaluru. Focus: Computer Vision, Backend, Edge AI. Projects: DriverGuard and OceanCred." width="100%"/>
+  <img src="profile-card.svg" alt="Sourabh Kumar — B.E. Computer Science 2027, Bengaluru. Focus: Computer Vision, Backend, Edge AI. Projects: DriverGuard and OceanCred." width="100%"/>
 </p>
 
 <p align="center">
